@@ -24,7 +24,7 @@ interface Chargeable {
 
 class ElectricCar {
 - batteryLevel : int
-+ ElectricCar(make : String}
++ ElectricCar(make : String)
 + maxSpeed() : int
 + charge() : void
 }
