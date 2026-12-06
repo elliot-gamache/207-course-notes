@@ -22,8 +22,25 @@ interface Chargeable {
   + charge() : void
 }
 
-' TODO: add "abstract class Vehicle", "class Car", and "class ElectricCar"
-'       (with their fields and methods), then add the arrows between all four
-'       types.
+class ElectricCar {
+- batteryLevel : int
++ ElectricCar(make : String}
++ maxSpeed() : int
++ charge() : void
+}
+
+class Car {
++ Car(make : String)
++ maxSpeed() : int
+}
+
+abstract class Vehicle {
+  # make : String
+  + maxSpeed() : int
+}
+
+Chargeable <|.. ElectricCar
+Vehicle <|-- Car
+Car <|-- ElectricCar
 
 @enduml
